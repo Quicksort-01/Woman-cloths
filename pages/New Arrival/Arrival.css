@@ -1,0 +1,331 @@
+*body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+header {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)),
+        url("/Assests/background.jfif");
+    /* background-repeat: no-repeat;
+      background-size: cover;
+  background-position: center center; */
+    width: 99vw;
+    height: 10vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    display: flex;
+
+
+
+}
+
+li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 24px;
+    /* font-weight: bold; */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+li a:hover {
+    background-color: #c46767;
+    color: white;
+}
+
+.headericons i{
+    margin: 10px;
+    /* padding: 20px; */
+    /* display: flex; */
+    /* justify-content: space-around; */
+    font-size: 30px;
+    text-align: right;
+    color: white;
+    /* position: relitive; */
+}
+
+.headericons input{
+    width: 230px;
+    height: 30px;
+    border: 2px solid rgb(238, 162, 174);
+}
+
+.heading {
+    text-align: center;
+    font-size: 70px;
+    font-style: italic;
+}
+
+footer div {
+    display: flex;
+    background-color: rgb(241, 210, 215);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lastsection ul {
+    display: block;
+    font-size: 34px;
+}
+
+.lastsection li {
+    color: rgb(89, 83, 83);
+    font-size: 24px;
+}
+
+.lastsection h3 {
+    color: black;
+    font-weight: bold;
+}
+
+.GetUpdates h2 {
+    color: black;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.GetUpdates {
+    display: block;
+    margin: 10px;
+
+}
+
+.GetUpdates button {
+    color: white;
+    background-color: #000;
+    margin: 3px;
+    padding: 15px;
+    width: 360px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-self: center;
+    display: block;
+    margin-bottom: 13px;
+}
+
+.GetUpdates button:hover {
+    /* transform: scale(1.1); */
+    color: black;
+    background-color: rgb(149, 147, 147);
+    border: none;
+
+}
+.GetUpdates input {
+    width: 350px;
+    height: 50px;
+}
+
+.Copyrightsection {
+    display: flex;
+    padding-left: 200px;
+    padding-right: 20px;
+}
+
+.Copyrightsection i {
+    font-size: 35px;
+    justify-self: center;
+}
+
+.Copyrightsection h2 {
+    font-size: 16px;
+    font-style: italic;
+}
+
+
+.heading {
+    text-align: center;
+    font-size: 70px;
+    font-style: italic;
+}
+
+.NewArrival {
+    display: grid;
+    grid-template-columns: 240px 240px 240px 240px;
+    /* grid-template-rows: 430px 430px 430px; */
+    gap: 70px;
+    justify-content: center;
+
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: 0 auto; */
+}
+
+.NewArrival h2 {
+    font-size: 33px;
+    text-align: center;
+
+}
+
+
+.dressitems {
+    border: 2px solid rgb(203, 196, 196);
+    border-radius: 9px;
+    width: 250px;
+    padding: 10px;
+    padding: 20px;
+    /* transition: all 1s ease-in-out 00s; */
+    transition: all 0.3s ease-in-out;
+    background: white;
+    text-align: center;
+}
+
+
+.dressitems img {
+    width: 250px;
+    height: 200px;
+    border-radius: 9px;
+    /* object-fit: cover; */
+}
+
+
+.dressitems h4 {
+    color: rgb(185, 182, 182);
+    font-size: 18px;
+    text-align: center;
+}
+
+.dressitems h2 {
+    font-size: 14px;
+    text-align: center;
+
+
+}
+
+.dressitems p {
+    font-size: 16px;
+    text-align: center;
+    color: red;
+}
+
+.dressitems button {
+    padding: 10px 40px;
+    text-align: center;
+    /* margin-left: 60px; */
+    background: #000;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+    transition: transform 1s ease 0s;
+    align-items: center;
+    justify-items: center;
+}
+
+.dressitems button:hover {
+    transform: scale(1.2);
+    color: black;
+    background-color: yellow;
+
+}
+
+.dressitems:hover {
+    transform: scale(1.1);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.showmorebutton {
+    margin-top: 10px;
+    padding: 8px 15px;
+    color: black;
+    border: 2px solid rgb(238, 162, 174);
+    border-color: rgb(238, 162, 174);
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    justify-self: center;
+    display: block;
+    margin-bottom: 13px;
+}
+
+.showmorebutton:hover {
+    background-color: black;
+    border: none;
+    color: white;
+
+}
+
+.togglecontainer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+
+}
+
+/* #showMoreToggle:checked~.toggle-container {
+    max-height: 2000px;
+} */
+
+#showMoreToggle:checked~.showmorebutton::before {
+    content: "Show Less";
+}
+
+.showmorebutton::before {
+    font-size: 16px;
+}
+
+#show-more:checked~.togglecontainer {
+    max-height: 1000px;
+}
+
+#show-more {
+    display: none;
+}
+
+/* ============================================================================== */
+select {
+    /* appearance: none; */
+    font-size: 24px;
+    width: 270px;
+    height: 40px;
+    border-color: 2px solid rgb(174, 163, 163);
+    margin-bottom: 20px;
+    justify-items: right;
+    /* top: 20px; */
+    /* right: 20px; */
+}
+
+.Dropdown {
+    justify-self: right;
+    margin-top: 30px;
+    margin-right: 30px;
+}
+
+.TrendySales {
+    margin-bottom: 70px;
+}
+
+.cartbutton {
+    margin-bottom: 12px;
+}
+
+.ratingstarts {
+    margin-bottom: 10px;
+    color: rgb(255, 192, 74);
+    /* border-color: 2px solid rgb(255, 192, 74);
+    color: white; */
+}
+
+/* ratingstarts i {
+    color: white;
+    border-color: 2x solid rgb(255, 192, 74);
+} */
+ 

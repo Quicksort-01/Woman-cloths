@@ -1,0 +1,213 @@
+*body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+header {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)),
+        url("/Assests/background.jfif");
+    /* background-repeat: no-repeat;
+      background-size: cover;
+  background-position: center center; */
+    width: 99vw;
+    height: 10vh;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+ul {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    display: flex;
+
+
+
+}
+
+li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 24px;
+    /* font-weight: bold; */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+li a:hover {
+    background-color: #c46767;
+    color: white;
+}
+
+.headericons i{
+    margin: 10px;
+    /* padding: 20px; */
+    /* display: flex; */
+    /* justify-content: space-around; */
+    font-size: 30px;
+    text-align: right;
+    color: white;
+    /* position: relitive; */
+}
+
+.headericons input{
+    width: 230px;
+    height: 30px;
+    border: 2px solid rgb(238, 162, 174);
+}
+
+.trackpagecontainer {
+    margin: 0px 170px;
+}
+
+.trackpagecontainer h2 {
+    color: black;
+    font-size: 34px;
+    text-align: left;
+    /* justify-self: left;` */
+    margin-top: 70px;
+}
+
+.trackpagecontainer p {
+    color: black;
+    font-size: 24px;
+    margin-bottom: 70px;
+    text-align: left;
+}
+
+.OrderTracking {
+    color: black;
+    display: flex;
+    justify-content: space-around;
+}
+
+.Track{
+    color: black;
+    border-color: rgb(238, 162, 174);
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    display: block;
+    width: 130px;
+    height: 40px;
+    margin-left: 80px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.Track button:hover {
+    transform: scale(1.2);
+    color: white;
+    background-color: rgb(238, 162, 174);
+}
+
+.OrderTracking input {
+    width: 450px;
+    height: 35px;
+    border-color: rgb(238, 162, 174);
+    border-radius: 2px;
+}
+
+
+footer div {
+    display: flex;
+    background-color: rgb(241, 210, 215);
+    justify-content: space-between;
+}
+
+.lastsection ul {
+    display: block;
+    font-size: 34px;
+}
+
+.lastsection li {
+    color: rgb(89, 83, 83);
+    font-size: 24px;
+}
+
+.lastsection h3 {
+    color: black;
+    font-weight: bold;
+}
+
+.GetUpdates h2 {
+    color: black;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.GetUpdates {
+    display: block;
+    margin: 10px;
+
+}
+
+.GetUpdates button {
+    color: white;
+    background-color: #000;
+    margin: 3px;
+    padding: 15px;
+    width: 360px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-self: center;
+    display: block;
+    margin-bottom: 13px;
+}
+
+.GetUpdates button:hover {
+    /* transform: scale(1.1); */
+    color: black;
+    background-color: rgb(149, 147, 147);
+    border: none;
+
+}
+/* .GetUpdates button:hover {
+    transform: scale(1.2);
+    color: white;
+    background-color: rgb(238, 162, 174);
+
+} */
+.GetUpdates input {
+    width: 350px;
+    height: 50px;
+}
+
+
+.Copyrightsection {
+    display: flex;
+    padding-left: 200px;
+    padding-right: 20px;
+}
+
+.Copyrightsection i {
+    font-size: 35px;
+    justify-self: center;
+}
+
+.Copyrightsection h2 {
+    font-size: 16px;
+    font-style: italic;
+}
+
+.cartbutton {
+    margin-bottom: 12px;
+}
+
+.ratingstarts {
+    margin-bottom: 10px;
+    color: rgb(255, 192, 74);
+    /* border-color: 2px solid rgb(255, 192, 74);
+    color: white; */
+}

@@ -1,0 +1,399 @@
+*body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)),
+        url("/Assests/background.jfif");
+    background-size: cover;
+    width: 99vw;
+    height: 90vh;
+    /* header {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), url("/Assests/background.jfif");
+    width: 99vw;
+    height: 10vh;
+} */
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* this */
+    padding: 0 20px;
+    height: 80px;
+
+}
+
+ul {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    display: flex;
+}
+
+li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 24px;
+    /* font-weight: bold; */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+li a:hover {
+    background-color: #c46767;
+    color: white;
+}
+
+.headericons i{
+    margin: 10px;
+    /* padding: 20px; */
+    /* display: flex; */
+    /* justify-content: space-around; */
+    font-size: 30px;
+    text-align: right;
+    color: white;
+    /* position: relitive; */
+}
+
+.headericons input{
+    width: 230px;
+    height: 30px;
+    border: 2px solid rgb(238, 162, 174);
+}
+
+main {
+    text-align: center;
+    margin-top: 123px;
+    color: white;
+}
+
+h1 {
+    font-size: 90px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+main p {
+    font-size: 36px;
+}
+
+.heading {
+    text-align: center;
+    font-size: 70px;
+    font-style: italic;
+}
+
+.NewArrival {
+    display: grid;
+    grid-template-columns: 240px 240px 240px 240px;
+    /* grid-template-rows: 430px 430px 430px; */
+    gap: 70px;
+    justify-content: center;
+
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: 0 auto; */
+}
+
+.NewArrival h2 {
+    font-size: 33px;
+    text-align: center;
+
+}
+
+
+.dressitems {
+    border: 2px solid rgb(203, 196, 196);
+    border-radius: 9px;
+    width: 250px;
+    padding: 10px;
+    padding: 20px;
+    /* transition: all 1s ease-in-out 00s; */
+    transition: all 0.3s ease-in-out;
+    background: white;
+    text-align: center;
+}
+
+
+.dressitems img {
+    width: 250px;
+    height: 200px;
+    border-radius: 9px;
+    /* object-fit: cover; */
+}
+
+
+.dressitems h4 {
+    color: rgb(185, 182, 182);
+    font-size: 18px;
+    text-align: center;
+}
+
+.dressitems h2 {
+    font-size: 14px;
+    text-align: center;
+
+
+}
+
+.dressitems p {
+    font-size: 16px;
+    text-align: center;
+    color: red;
+}
+
+.dressitems button {
+    padding: 10px 40px;
+    text-align: center;
+    /* margin-left: 60px; */
+    background: #000;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+    transition: transform 1s ease 0s;
+    align-items: center;
+    justify-items: center;
+}
+
+.dressitems button:hover {
+    transform: scale(1.2);
+    color: black;
+    background-color: yellow;
+
+}
+
+.dressitems:hover {
+    transform: scale(1.1);
+    /* transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); */
+}
+
+.showmorebutton {
+    margin-top: 10px;
+    padding: 8px 15px;
+    color: black;
+    border: 2px solid rgb(238, 162, 174);
+    /* border-color: rgb(238, 162, 174); */
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    justify-self: center;
+    display: block;
+    margin-bottom: 13px;
+}
+
+.showmorebutton:hover {
+    background-color: black;
+    border: none;
+    color: white;
+
+}
+
+.togglecontainer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+
+}
+
+/* #showMoreToggle:checked~.toggle-container {
+    max-height: 2000px;
+} */
+
+#showMoreToggle:checked~.showmorebutton::before {
+    content: "Show Less";
+}
+
+.showmorebutton::before {
+    font-size: 16px;
+}
+
+#show-more:checked~.togglecontainer {
+    max-height: 1000px;
+}
+
+#show-more {
+    display: none;
+}
+
+.service {
+    margin: 170px 10px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.service div {
+    padding: 20 px;
+}
+
+.service h2 {
+    font-weight: bold;
+    font-size: 60px;
+    font-style: italic;
+}
+
+.service p {
+    /* font-weight: bold;  */
+    font-size: 30px;
+    margin: 0px 19px;
+}
+
+.service div i {
+    font-size: 50px;
+}
+
+footer div {
+    display: flex;
+    background-color: rgb(241, 210, 215);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lastsection ul {
+    display: block;
+    font-size: 34px;
+}
+
+.lastsection li {
+    color: rgb(89, 83, 83);
+    font-size: 24px;
+}
+
+.lastsection h3 {
+    color: black;
+    font-weight: bold;
+}
+
+.GetUpdates h2 {
+    color: black;
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.GetUpdates {
+    display: block;
+    margin: 10px;
+
+}
+
+.GetUpdates button {
+    color: white;
+    background-color: #000;
+    margin: 3px;
+    padding: 15px;
+    width: 360px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-self: center;
+    display: block;
+    margin-bottom: 13px;
+}
+
+.GetUpdates button:hover {
+    /* transform: scale(1.1); */
+    color: black;
+    background-color: rgb(149, 147, 147);
+    border: none;
+
+}
+.GetUpdates input {
+    width: 350px;
+    height: 50px;
+}
+
+.Copyrightsection {
+    display: flex;
+    padding-left: 200px;
+    padding-right: 20px;
+}
+
+.Copyrightsection i {
+    font-size: 35px;
+    justify-self: center;
+}
+
+.Copyrightsection h2 {
+    font-size: 16px;
+    font-style: italic;
+}
+
+.slider {
+    overflow: hidden;
+    position: relative;
+    background: #ebebeb;
+    display: flex;
+    justify-content: center;
+    border: 5px solid lightgrey;
+    margin: 20px;
+    padding: 30px;
+    animation: slider 20s infinite;
+    float: inline-end;
+    width: 100%;
+}
+
+@keyframes slider {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(150px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* width: max-content;  */
+.slidetrack {
+    animation: slider 20s linear infinite;
+}
+
+
+
+.Copyrightsection i fa-brands fa-whatsapp {
+    color: rgb(165, 232, 65);
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    /* background-color: #25D366; */
+    /* color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px; */
+}
+.cartbutton {
+    margin-bottom: 12px;
+}
+
+.ratingstarts {
+    margin-bottom: 10px;
+    color: rgb(255, 192, 74);
+    /* border-color: 2px solid rgb(255, 192, 74);
+    color: white; */
+}
+
+.color button{
+    border-color:2px solid gainsboro;
+   justify-content: space-between;
+margin-bottom: 4px;}
